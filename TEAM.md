@@ -1,27 +1,17 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Hình thức: cá nhân · Lớp: L3B
+
+Repo: `K5-L3B-Track3-Day21-VuXuanBach-2A202603803-LoRASFT`
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Vũ Xuân Bách | 2A202603803 | Thực hiện bài lab cá nhân | Chưa xác nhận |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## VuXuanBach-2A202603803
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Đã kiểm tra môi trường và mask trên dữ liệu LogiX với hỗ trợ từ Codex (CP0–CP1).
+- Đã train adapter LoRA trên Colab Tesla T4 qua Antigravity, đánh giá base và adapted trên dev, rồi chạy lại các bản GGUF sau export (CP2–CP4).
+- Đóng góp: 100% phần việc của thành viên duy nhất.
