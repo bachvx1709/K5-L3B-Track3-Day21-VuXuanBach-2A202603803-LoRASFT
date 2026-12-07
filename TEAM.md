@@ -6,7 +6,7 @@ Repo: `K5-L3B-Track3-Day21-VuXuanBach-2A202603803-LoRASFT`
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Vũ Xuân Bách | 2A202603803 | Thực hiện bài lab cá nhân | Chưa xác nhận |
+| 1 | Vũ Xuân Bách | 2A202603803 | Thực hiện bài lab cá nhân | Đã nộp |
 
 # Cá nhân
 
